@@ -1,0 +1,15 @@
+# Python bytecode / cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# High score lokal (file skor tertinggi yang dibuat saat game berjalan)
+highscore.txt
+
+# VS Code / editor
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
