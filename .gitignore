@@ -2,14 +2,29 @@
 __pycache__/
 *.py[cod]
 *$py.class
+*.egg-info/
+*.egg
 
-# High score lokal (file skor tertinggi yang dibuat saat game berjalan)
-highscore.txt
+# High score lokal (file skor & statistik yang dibuat saat game berjalan)
+highscore.json
+highscore.json.tmp
 
-# VS Code / editor
+# Virtual environment
+venv/
+env/
+.venv/
+
+# IDE / editor
 .vscode/
 .idea/
 
 # OS files
 .DS_Store
 Thumbs.db
+
+# Log & temp
+*.log
+*.tmp
+
+# Assets runtime (jika ada yang dibuat otomatis)
+assets/audio/gen/
